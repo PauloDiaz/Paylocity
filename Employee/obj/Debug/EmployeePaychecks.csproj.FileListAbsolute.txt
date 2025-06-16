@@ -1,0 +1,8 @@
+E:\Jobs2025\Paylocity\CodeChallenge\TRABAJOv2\Employee\Employee\obj\Debug\EmployeePaychecks.csproj.AssemblyReference.cache
+E:\Jobs2025\Paylocity\CodeChallenge\TRABAJOv2\Employee\Employee\obj\Debug\EmployeePaychecks.csproj.CoreCompileInputs.cache
+E:\Jobs2025\Paylocity\CodeChallenge\TRABAJOv2\Employee\Employee\bin\Debug\EmployeePaychecks.exe.config
+E:\Jobs2025\Paylocity\CodeChallenge\TRABAJOv2\Employee\Employee\bin\Debug\EmployeePaychecks.exe
+E:\Jobs2025\Paylocity\CodeChallenge\TRABAJOv2\Employee\Employee\bin\Debug\EmployeePaychecks.pdb
+E:\Jobs2025\Paylocity\CodeChallenge\TRABAJOv2\Employee\Employee\obj\Debug\EmployeePaychecks.exe
+E:\Jobs2025\Paylocity\CodeChallenge\TRABAJOv2\Employee\Employee\obj\Debug\EmployeePaychecks.pdb
+E:\Jobs2025\Paylocity\CodeChallenge\TRABAJOv2\Employee\Employee\obj\Debug\EmployeePaychecks.exe.config
